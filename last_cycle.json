@@ -1,12 +1,12 @@
 {
-  "scraped": 145,
-  "india": 145,
-  "matched": 1,
+  "scraped": 368,
+  "india": 368,
+  "matched": 11,
   "new": 0,
   "sent": 0,
   "seen_total": 641,
   "fresh_today": 0,
   "telegram_ok": true,
   "telegram_detail": "getMe=200 getChat=200 {\"ok\":true,\"result\":{\"id\":-1003570586532,\"title\":\"US Tax Jobs information \\ud83c",
-  "at": "2026-12-23T09:34:49.173248"
+  "at": "2026-12-23T20:39:15.945922"
 }
